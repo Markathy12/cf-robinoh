@@ -60,6 +60,7 @@ section {
     border-radius: 5px;
     font-weight: bold;
     transition: background-color 0.3s;
+    font-family: inherit;
 }
 
 .bouton:hover {
@@ -72,6 +73,23 @@ img {
     border-radius: 5px;
 }
 
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+form label {
+    display: block;
+}
+
+input, select {
+    padding: 10px;
+    width: 35%;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-family: inherit;
+}
 .photos {
     display: flex;
     gap: 10px;
