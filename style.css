@@ -72,6 +72,16 @@ img {
     border-radius: 5px;
 }
 
+.photos {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+
+.photos img {
+    max-width: 50%;
+}
+
 footer {
     background-color: #111;
     color: #fff;
