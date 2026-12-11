@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -9,7 +10,72 @@
     <link rel="stylesheet" href="style.css">
     <title>Inscription - CF Robinoh</title>
 </head>
+
 <body>
-    
+    <header>
+        <h1>CF Robinoh</h1>
+        <nav>
+            <a href="index.html">Accueil</a>
+            <a href="equipes.html">Équipes</a>
+            <a href="inscription.html">Inscription</a>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Formulaire d'inscription</h2>
+            <p> cette page est dédiée aux inscriptions pour ceux qui souhaitent rejoindre notre club.</p>
+            <form>
+                <div>
+                    <label for="nom">Nom :</label>
+                    <input type="text" id="nom" name="nom" required>
+                </div>
+                <div>
+                    <label for="naissance">Date de naissance :</label>
+                    <input type="date" id="naissance" name="naissance" required>
+                </div>
+
+                <div>
+                    <label for="catégorie">Catégorie :</label>
+                    <select name="categorie" id="categorie" required>
+                        <option>U9</option>
+                        <option>U13</option>
+                        <option>U16</option>
+                         <option>U19</option>
+
+                    </select>
+                </div>
+                <div>
+                    <label for="poste">Poste :</label>
+                    <select name="poste" id="poste" required>
+                        <option>Attaquant</option>
+                        <option>Milieu</option>
+                        <option>Défenseur</option>
+                        <option>Gardien</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="email">Email :</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div>
+                    <label for="telephone">Téléphone :</label>
+                    <input type="tel" id="telephone" name="telephone" required>
+                </div>
+
+                <button type="submit">S'inscrire</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 CF Robinoh. Tous droits réservés.</p>
+        <p><a href="mailto:contact@cfrobinoh.ca">Contact : contact@cfrobinoh.ca</a></p>
+        <p>Montréal, Canada</p>
+        <p><a href="tel:514-555-5555">téléphone : 514-555-5555</a></p>
+    </footer>
+
 </body>
+
 </html>
